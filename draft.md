@@ -21,7 +21,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 
 ### R in the Real World
-
++ [Mapping Crime Hotspots in Indonesia Using R: A Spatial Autocorrelation & LISA Approach](https://rstatlab.com/mapping-crime-hotspots-in-indonesia-using-r-a-spatial-autocorrelation-lisa-approach/)
 
 
 ### R in Organizations
